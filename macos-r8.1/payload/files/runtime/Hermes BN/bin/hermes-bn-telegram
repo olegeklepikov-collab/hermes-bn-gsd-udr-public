@@ -1,0 +1,7 @@
+#!/bin/bash
+set -e
+source '__HERMES_BN_ROOT__/environment.sh'
+case "${1:-status}" in
+  start|stop|restart|status) exec "$HERMES_BN_ROOT/bin/hermes-bn" gateway "${1:-status}" ;;
+  *) echo "Use start, stop, restart or status" >&2; exit 2 ;;
+esac

@@ -1,0 +1,202 @@
+[
+  {
+    "path": "runtime/Hermes BN/GSD/releases/0.2.13-hermes-0.22.2-r4/bn_gsd/tool_policy.py",
+    "old": "f0ad269ae0f04096540923e4ed8759fc079ea038db061a22d8e882744b76be72",
+    "new": "484198e1aa1f77e0080895ea3b1b328f45f6e76da6257e22a6e5406c5644b16e"
+  },
+  {
+    "path": "deployment/configure-parser.py",
+    "old": "5c03f1e4d029c5d6b7d13737802a15498d52bda5f54a11b479dc3eb233b6c60a",
+    "new": "b7c0fa685fdd150d03940af418fe19d65b7924fec3e55a54c12a19b1972f4f19"
+  },
+  {
+    "path": "deployment/prepare-udr.py",
+    "old": "f2ca16e5689a1e3ac476d7e87d27a44f52c83263f6c16008dc2b432320fdf530",
+    "new": "a56105e307019f3a4879fb00d2dd814ced1ceaa5c5f79b60f5fb0eaaead47637"
+  },
+  {
+    "path": "deployment/activate-gsd.py",
+    "old": "473641cf94a1521f7ac29e36efd174fe613d61c7546ca86136bd535ceeecc003",
+    "new": "1e91fc75376adead721d5117b96cc5574dd89f6e0479891705e5aaedafd1c017"
+  },
+  {
+    "path": "deployment/finalize-prepared.py",
+    "old": "c738992587bf0737ee2837e72803b1c93f177fbb9103680e1eeb78e0f040835a",
+    "new": "7a6b7c755aa5d82375d1d1d31b18404c4061f35c55f4b42d8dca0e3d82e4a704"
+  },
+  {
+    "path": "runtime/Hermes BN/Memory/releases/1.4.2/bn_memory/__init__.py",
+    "old": "70116c27ae84487e2e76c49f2a3f3439c0ac9d45019d9943427681969e2c3212",
+    "new": "e43b434632db7c70879ba7063a4f6dc66af45bd355f48fb697dc6d8d25d9dd15"
+  },
+  {
+    "path": "runtime/Hermes BN/Memory/releases/1.4.2/bn_memory/source_access.py",
+    "old": "f28c32f061b99ad5f0c5551d04280247a697d896488ff0bbe13e3332c9774a2e",
+    "new": "b445a45dcefd39ffacddf1a54fd92f7b5b7c6ae6c1a0cbacaea23ced3989aabf"
+  },
+  {
+    "path": "runtime/Hermes BN/data/plugins/bn-common-memory/plugin.yaml",
+    "old": "4817cb9f113fa2401711e50b0d018e557fa20b45c2122ca07fe31196e054ec3d",
+    "new": "2b85804a2224ca79f3a92a18cbd189792eff243fd8b9d0fc8b5e114c23de7aa2"
+  },
+  {
+    "path": "runtime/Hermes BN/data/profiles/bn-gsd-only/plugins/bn-common-memory/plugin.yaml",
+    "old": "4817cb9f113fa2401711e50b0d018e557fa20b45c2122ca07fe31196e054ec3d",
+    "new": "2b85804a2224ca79f3a92a18cbd189792eff243fd8b9d0fc8b5e114c23de7aa2"
+  },
+  {
+    "path": "runtime/Hermes BN/data/profiles/bn-udr-only/plugins/bn-common-memory/plugin.yaml",
+    "old": "4817cb9f113fa2401711e50b0d018e557fa20b45c2122ca07fe31196e054ec3d",
+    "new": "2b85804a2224ca79f3a92a18cbd189792eff243fd8b9d0fc8b5e114c23de7aa2"
+  },
+  {
+    "path": "runtime/Hermes UDR/operator/bn-bridge/plugin/__init__.py",
+    "old": "25ba10318106e37ac69949d8c2afac294bac83c163cd6927a6fec3655b85449d",
+    "new": "959b6a3b378d0554836b134908435bcfa3f4ada94d247b67f80c0efcd0a6ee34"
+  },
+  {
+    "path": "runtime/Hermes UDR/operator/bn-bridge/server.py",
+    "old": "1351c5fcdad9ca8ddb7ceaa8797eb18031038c300e84b727531afd98eb9fe1ae",
+    "new": "c3f32cd278ace434ecf296ef86b593ca3f88786dfcdd1616aac63a8be1ae108e"
+  },
+  {
+    "path": "install-support/repair-r8/tests/native_e2e.py",
+    "old": "2935a3d7da065d65b9ea97680771ef32d95f7dce28d838114f6602419adce7d5",
+    "new": "6d8144bd0369ce0eeecab526c94b4c42d36effccd933a3173780d9e8e79d89ff"
+  },
+  {
+    "path": "install-support/repair-r8/tests/restart_readback.py",
+    "old": "fd25cceca47ef705676f769380aa3d9ebaf336aa3370d0978520cd52d2ec4585",
+    "new": "ea250916aabd0802600d280ff23bdbc92bacff6d1a8cde16074eb54272510696"
+  },
+  {
+    "path": "install-support/repair-r8/tests/profile_probe.py",
+    "old": "7a8d6e0a1f1ce4e4237bc9596926805d52b0c516e93e7e0adba7058b426e62f5",
+    "new": "fde764bc812ff439688c6bf5e183e4043f43bb7d12770c80c387e5ffcdec5079"
+  },
+  {
+    "path": "install-support/repair-r8/code/repair.py",
+    "old": "52f20ca76f0fb853a46286d7f7a2b88c95f9c5885a2da68c677615d56bb68717",
+    "new": "45db5042d302f112825d94606b30edad779bec4207669dd65bceb479d91a266d"
+  },
+  {
+    "path": "install-support/repair-r8/code/foundation_setup.py",
+    "old": "841d3b56e13d0c9b5502f72393291cba2722470e443d9c821526a1081cd2db45",
+    "new": "e342468f299f0708dd0df4bbd70dbc700420c452a1b2d78a361c9ada00fc75c1"
+  },
+  {
+    "path": "runtime/Hermes BN/Memory/releases/1.4.2/bn_memory/embeddings.py",
+    "old": "c3874b23f899ff2bb3be7b9d78398ec794fa33559e785e9af4c87778d3f8fb22",
+    "new": "68071875b182725d90f46f6486ce8695420ee918236a609e19f9fd7726160a3a"
+  },
+  {
+    "path": "runtime/Hermes BN/Memory/releases/1.4.2/bn_memory/workers.py",
+    "old": "e2dfd3c9042dff0312606b9307a1bc7e8bf5618fed371da186b5b5847de29da7",
+    "new": "82a675904560cab3f77e61e060198397bb659a1441148a518391ae47d85522d6"
+  },
+  {
+    "path": "runtime/Hermes BN/Memory/releases/1.4.2/bn_memory/cognee_worker.py",
+    "old": "d833e580462d30ca67d384dcbbff9b9e2f40e441ff8fb3f228077bf1736f09cb",
+    "new": "ab33876d41dd1471e45ede6b423ce596ff49f2766583900e9a00990ecabdfbe0"
+  },
+  {
+    "path": "runtime/Hermes BN/Memory/releases/1.4.2/bn_memory/openrouter_bn.py",
+    "old": null,
+    "new": "fa79735df89b5fd10c899597a4a661047f6b756affc23fc3cd5445791a3e4502"
+  },
+  {
+    "path": "runtime/Hermes UDR/operator/openrouter_bn.py",
+    "old": null,
+    "new": "fa79735df89b5fd10c899597a4a661047f6b756affc23fc3cd5445791a3e4502"
+  },
+  {
+    "path": "runtime/Hermes UDR/operator/openrouter_embeddings.py",
+    "old": null,
+    "new": "1d84c127b6008b9549d9d43c6a32be83a3aee39aaed89ea223f6701ca4285bdd"
+  },
+  {
+    "path": "runtime/Hermes UDR/operator/graphiti_hermes.py",
+    "old": "48c2d29dc4f638c343390418be4b659eb5bc3fcf1530d284a59982745f1ab310",
+    "new": "bb962351e307198997f4cb29398be0197fc0983e3c7b20038885131692edbe6e"
+  },
+  {
+    "path": "runtime/Hermes BN/bin/hermes-bn-telegram",
+    "old": "45a9f4fbe5fa3f8dd04b3ae8954db44248f4bb882abe3537b7496d4ed60eaa98",
+    "new": "7859dfc53bb2a0d318ddd630077069e5aa49bfc6d323c493501a416ac20b0586"
+  },
+  {
+    "path": "runtime/Hermes BN/bin/hermes-bn-module-mode.py",
+    "old": "13a88f7b6a6cc8567f24f9eaad5e5724dc5a7754932a5040fd4399899950ee2a",
+    "new": "9a40ec58a7010e150eb54d8cf28455300b79b4157172de04f571785358e6f862"
+  },
+  {
+    "path": "runtime/Hermes UDR/operator/bn-bridge/mode.py",
+    "old": "13a88f7b6a6cc8567f24f9eaad5e5724dc5a7754932a5040fd4399899950ee2a",
+    "new": "9a40ec58a7010e150eb54d8cf28455300b79b4157172de04f571785358e6f862"
+  },
+  {
+    "path": "CURRENT-VERSIONS.json",
+    "old": "ba40c92b7bd11f919c391eac935a982eac63ff0a94335f869141fcf1d46343a8",
+    "new": "c0f8670e9fb31e6af2d5d975d062b3ac94048c8f9ffcc730261836c5033420db"
+  },
+  {
+    "path": "runtime/Hermes BN/GSD/releases/0.2.13-hermes-0.22.2-r4/plugin/plugin.yaml",
+    "old": "57cf4c1bf9fe8510718ea50e4546b379ce27de28294f58536f8cd1ffa3731347",
+    "new": "2ae9eaf1cdbb45d636c17f38a95dfcc7006a560aef5dfd3b79c5691ce1bf59d2"
+  },
+  {
+    "path": "runtime/Hermes BN/GSD/releases/0.2.13-hermes-0.22.2-r4/bn_gsd/__init__.py",
+    "old": "3c99fcbefa3b3a4472a446a41855154d96aa1dae17578d4f3200f9c3be677425",
+    "new": "fac69f615f5c43bc0a9c432a31925faa0696e3073c8b38819caa395286230fd2"
+  },
+  {
+    "path": "runtime/Hermes BN/Memory/releases/1.4.2/bn_memory/plugin.py",
+    "old": "8f5492eb1b9ef2974862dec452b98765814f85d536a83a8316d5d041f7977fd9",
+    "new": "6bba5eb0d1e19abd8acc15b8c0fc433938a60c1e19dabf70cb0ccc998f8aad86"
+  },
+  {
+    "path": "runtime/Hermes BN/Memory/releases/1.4.2/bn_memory/broker.py",
+    "old": "c579611e2dbe1fdcba82db1a40207cb4e4deae84758121784b7e643428a77dbf",
+    "new": "cfbdcb96f502c6d17c0ba8aed974a7c07a05c501eef9eeba90a4e2a4ffa2de0d"
+  },
+  {
+    "path": "runtime/Hermes BN/Zotero/scripts/authorize.py",
+    "old": "284c6c44970ef8ccce710e3a1f2267481216e66baabe1759d914a4dacdfd1432",
+    "new": "94e8a1613e202fe3544be11923f854be3ea6e241894992de15183e218fada1a1"
+  },
+  {
+    "path": "runtime/Hermes BN/environment.sh",
+    "old": "aeae32a8d9f862636bddd7dd90b221517e6c3676118dc70d9d308844351c9baf",
+    "new": "6dee22764cf5be4af2c86d1afc7e6c75e1f4b4ea170fb597f93e075d513be128"
+  },
+  {
+    "path": "runtime/Hermes UDR/operator/bn-bridge/backend.py",
+    "old": "67559adaa94e890fe21cee0d95c478a0d270b3ffdfd71417671e703e257c9b11",
+    "new": "3b7068c5b73e79dc6106bb67951fe7c4f6e994009bdd9f943fb75ec4c8692285"
+  },
+  {
+    "path": "install-support/repair-r8/tests/check_ocr.py",
+    "old": "3ec0157f3ed2840f723ea755a5a0ca8af03b0e6eebdf1e8aa9ef7249df42f871",
+    "new": "191b48897db843b256946d7b3ae73ee09687f020884bc7717436aee9b1e2afae"
+  },
+  {
+    "path": "runtime/Hermes UDR/software/observability/phoenix-venv/lib/python3.11/site-packages/phoenix/server/grpc_server.py",
+    "old": "d3a48ed59d9775b3c57b252a70e2d2659a940c970d0103cfd651c6777ccf7e02",
+    "new": "9f11684ceabab685810be91fc5e0724df11e84fdfb5ce049349178bdfaea256f"
+  },
+  {
+    "path": "runtime/Hermes BN/GSD/releases/0.2.13-hermes-0.22.2-r4/sandbox_mcp.py",
+    "old": "90aafe6b68ff3fa0add379b85df74cddf0782729137ba3563a847c5ce7a2397f",
+    "new": "a88fadfee4f481aee9508acc1312e2aad52b703900f31d2ab6316cb4232c8f86"
+  },
+  {
+    "path": "runtime/Hermes BN/PubMed/api.py",
+    "old": "3eb5b1df3d12c8677537fc5d40d72d35ca11bf92d22b0be396e3889cbe06c63e",
+    "new": "6c2775bc59529f5781254cc0891665f45e0afe0cdbd468cd3ac68a3b8f02550f"
+  },
+  {
+    "path": "runtime/Hermes BN/R/cli.py",
+    "old": "30c2d2ff0f23818a129797fbf1c60fb9e07d284893b4de250e0d924552e1aebb",
+    "new": "f92e682f70526418b8fbd658968385f568838c8cda99290e107adaa2f5c117b6"
+  }
+]

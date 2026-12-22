@@ -1,11 +1,11 @@
 {
-  "entries": 450562,
+  "entries": 378273,
   "counts": {
-    "directory": 49159,
-    "file": 382065,
-    "symlink": 19338
+    "directory": 46440,
+    "file": 311162,
+    "symlink": 20671
   },
-  "logical_file_bytes": 29923042137,
+  "logical_file_bytes": 30617383909,
   "extended_attributes": false,
-  "manifest_sha256": "7c74044360072c3729a39218620d47825dec367f3d5026d49518cd4d957f51d2"
+  "manifest_sha256": "f00e7a5e441d98cb6401d42c0d4d46e861f55199b4c515120dae2e0474f9e1a3"
 }
